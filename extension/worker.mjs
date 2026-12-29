@@ -1,10 +1,9 @@
+import {launch} from './launch.mjs'
 import {openTool} from './handoff.mjs'
-import {readTables} from './read.mjs'
-chrome.action.onClicked.addListener(async tab=>{
-  let payload
-  try {
-    const [{result}]=await chrome.scripting.executeScript({target:{tabId:tab.id},func:readTables})
-    payload=result || {error:'Table capture failed. Try a smaller page.'}
-  } catch { payload={error:'Open a standard web page containing an HTML table and click Grid to Sheet again.'} }
-  await openTool(payload)
+
+chrome.action.onClicked.addListener(tab=>launch(tab.id))
+chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
+  if(sender.id!==chrome.runtime.id || !sender.tab || msg?.type!=='preview') return
+  openTool(msg.data).then(()=>reply(true),()=>reply(false))
+  return true
 })

@@ -1,37 +1,59 @@
 # Grid to Sheet – Copy web tables to Excel
 
-Choose columns from web tables, copy to a spreadsheet or export Excel, CSV and Markdown files locally.
+## Short description
 
-## Store description
+Pick a web table, filter rows, remove duplicates and export to Excel, CSV, JSON or Markdown. Copy directly into spreadsheets.
 
-Pick the columns you need from an HTML table. Download a workbook that keeps long order numbers and leading zeros as text.
+## Detailed description
 
-1. Click Grid to Sheet on a page with a visible HTML table. Choose the table from the list.
-2. Preview the first 100 rows and uncheck unwanted columns. Merged cells keep their value in the upper-left corner.
-3. Copy the selected columns or save Excel, CSV or Markdown. Exports include the full captured table.
+Turn a table on a web page into a spreadsheet you can use. Choose the rows and columns you need, keep long order IDs intact and save several tables in a single Excel workbook.
 
-Only HTML tables in the main page are supported. The extension cannot fetch unrendered rows, additional pages, canvas tables or embedded documents. Large pages may hit the 200,000-cell, 1,024-column, two-million-character or Chrome session storage limits. Excel output stores text rather than calculating formulas. CSV and clipboard output prefix potentially active formulas with an apostrophe. Clipboard output flattens line breaks. Use XLSX to preserve exact IDs and numeric-looking text.
+Click Grid to Sheet on a website, then pick a highlighted table. Review the results in a new tab before copying or downloading.
 
-Free and open source. No account, advertising, backend or paid API is required.
+• Select individual rows and columns, rename headings and sort by clicking a column.
+• Search the table and filter by text, empty cells or numeric comparisons.
+• Remove empty rows and duplicates from your export. Reset restores the original preview.
+• Include web addresses alongside linked text.
+• Combine up to 20 pages from a supported pager after confirmation.
+• Copy to Excel or Google Sheets, or save Excel, CSV, JSON and Markdown files.
+• Export multiple tables as separate Excel worksheets, with frozen headings and filters.
+• Switch between light and dark themes. Press ? in the editor for shortcuts.
 
-## Submission details
+Grid to Sheet works with visible HTML tables, ARIA grids and some aligned DIV layouts. Some sites only load rows as you scroll or use custom controls. Unsupported layouts, frames and PDFs may not work. Review the captured count before exporting. Excel stores cell values as text to preserve IDs.
 
-Suggested language is English. Suggested category is Workflow & Planning. Use the release ZIP and the following listing assets.
+Table processing runs on your device. Additional page collection can request public pages from the same site or advance the site's own Next button. No developer account, subscription, analytics or external processing service is required.
 
-- [128 px store icon](extension/icons/128.png)
-- [1280 × 800 screenshot](assets/review.png)
-- [440 × 280 promo image](assets/promo-440.png)
-- [1400 × 560 marquee](assets/promo-1400.png)
-- [Homepage](https://shresth-soni.github.io/grid-to-sheet/) · [Support](https://github.com/shresth-soni/grid-to-sheet/issues) · [Privacy policy](https://github.com/shresth-soni/grid-to-sheet/blob/main/PRIVACY.md)
+## Store fields and artwork
 
-Single purpose — Choose columns from web tables, copy to a spreadsheet or export Excel, CSV and Markdown files locally.
+Free · English · Suggested category Workflow & Planning
 
-Active tab and scripting read tables on the page you select. Storage passes table data in memory to the preview tab. There is no permanent access to sites.
+- [Product page](https://shresth-soni.github.io/grid-to-sheet/) · [Live demo](https://shresth-soni.github.io/grid-to-sheet/extension/)
+- [Privacy policy and Limited Use](https://github.com/shresth-soni/grid-to-sheet/blob/main/PRIVACY.md) · [Support](https://github.com/shresth-soni/grid-to-sheet/issues)
+- [Upload ZIP](https://github.com/shresth-soni/grid-to-sheet/releases/download/v1.1.0/grid-to-sheet-1.1.0.zip) · [128 px icon](extension/icons/128.png)
+- Screenshots in order · [Selecting data](assets/review.png) · [Multi-sheet export](assets/export.png) · [Dark mode and cleanup](assets/dark.png)
+- [Small promo tile](assets/promo-440.png) · [Marquee](assets/promo-1400.png)
 
-Remote code — None.
+## Privacy practices
 
-Grid to Sheet reads table text and labels in the active page only when invoked. It passes the result to the preview through chrome.storage.session, removing the handoff when read. If a preview does not open, temporary session data can remain until the browser session ends. The open preview keeps the table in memory. Clipboard and export files are created only at your request.
+**Single purpose** — Select and prepare table data from a web page for copying or downloading in spreadsheet and structured file formats.
 
-## Reviewer instructions
+**activeTab** — Temporarily access the current site when the user invokes the toolbar action or shortcut. No permanent host access is requested.
 
-Open an HTML table with a two-row header, long leading-zero IDs and a formula-like value. Exclude a column, export to Excel and confirm the remaining values are literal text. Test CSV, Markdown and clipboard exports.
+**scripting** — Run the packaged picker and reader on the chosen page to identify table structure, read cell text and links, and advance supported pagers only when requested.
+
+**storage** — Pass the selected page's table content to the preview via in-memory chrome.storage.session. The handoff is removed when read. The editor uses local storage for theme preference.
+
+**Remote code** — None. The scripts, icons and Excel compression library ship in the ZIP. Additional public HTML pages are read as data. No remote scripts are executed by the extension.
+
+**Data handling** — The extension handles website content, including selected page hostname, table headings, text and link URLs. It does not track browsing history. Processing stays on device. Optional page collection can contact the same origin or advance a site's existing pager in its own session. No developer server receives the content. Exports and clipboard writes are user initiated. The editor discards data when closed or reloaded. See the privacy policy for retention details.
+
+Complete the dashboard's current disclosures and certifications based on these behaviors. Check publisher identity, contact details, distribution settings and the preview before submitting.
+
+## Reviewer steps
+
+1. No sign-in is required. Open the [W3Schools example](https://www.w3schools.com/html/html_tables.asp), activate the extension and click a company cell.
+2. Uncheck a row, hide a column and try Copy. Open Export and choose an Excel workbook with two tables. Check both worksheets.
+3. On the [DataTables example](https://datatables.net/examples/basic_init/zero_configuration.html), activate the extension, choose Collect pages, click the employee table and confirm five pages. With ten entries per page, expect 50 data rows.
+4. Try the theme button and the help dialog. Close the editor and reload the source tab to reset the example.
+
+[Publishing guide](https://developer.chrome.com/docs/webstore/publish) · [Image specifications](https://developer.chrome.com/docs/webstore/images) · [Data disclosure guidance](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq)

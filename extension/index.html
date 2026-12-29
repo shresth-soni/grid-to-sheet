@@ -1,31 +1,69 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Grid to Sheet · Copy web tables to Excel</title>
+<title>Grid to Sheet · Table editor</title>
 <link rel="icon" href="icons/32.png">
 <link rel="stylesheet" href="style.css">
-
 <script type="module" src="app.mjs"></script>
-</head><body>
-<header><div class="wrap">
-<img width="36" height="36" src="icons/48.png" alt=""><strong>Grid to Sheet</strong>
-<span id="mode"></span><a hidden id="get" href="https://github.com/shresth-soni/grid-to-sheet/releases/latest">Get the extension ↗</a>
-</div></header>
-<main class="wrap">
-<h1>Choose your columns</h1><p>Preview the table and select the columns you want to take with you.</p>
-<div role="status" id="status"></div>
-<div class="actions">
-<select id="source" aria-label="Choose table"></select>
-<span id="size" class="pill"></span>
-<button id="toggle">Clear columns</button>
+</head>
+<body>
+<header>
+  <div class="brand"><img width="32" height="32" src="icons/48.png" alt="">Grid to Sheet</div>
+  <span id="mode" class="origin"></span>
+  <a id="get" href="https://github.com/shresth-soni/grid-to-sheet/releases/latest" target="_blank" rel="noopener noreferrer" hidden>Get extension ↗</a>
+  <div class="right">
+    <button class="plain square" id="theme" aria-label="Change theme" title="Change theme"></button>
+    <button class="plain square" id="help" aria-label="Help and keyboard shortcuts" title="Help and keyboard shortcuts (?)" data-icon="circle-question-mark"></button>
+    <span class="sep"></span>
+    <button id="copy" data-icon="copy" title="Copy selected rows for spreadsheets">Copy</button>
+    <button id="export" class="primary" data-icon="download">Export</button>
+  </div>
+</header>
+<div id="workspace" hidden>
+<aside id="sidebar">
+  <section class="sources">
+    <h2>Tables <span id="tableCount"></span></h2>
+    <nav id="tables" aria-label="Captured tables"></nav>
+  </section>
+  <section class="fields">
+    <h2>Columns <button class="plain text" id="toggle">Clear all</button></h2>
+    <div id="columns"></div>
+  </section>
+  <div class="local"><i data-icon="lock-keyhole"></i>Processed on this device</div>
+</aside>
+<main>
+  <div class="heading">
+    <button id="sidebarToggle" class="plain square" data-icon="panel-left" title="Tables and columns" aria-label="Tables and columns"></button>
+    <h1 id="title"></h1><span class="badge" id="pages" hidden></span>
+    <button id="reset" class="plain" data-icon="rotate-ccw">Reset</button>
+  </div>
+  <p id="warning" hidden></p>
+  <div class="tools">
+    <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="Search rows" aria-label="Search rows"><kbd>/</kbd></label>
+    <button id="filter" data-icon="list-filter">Filter</button>
+    <button id="clean" data-icon="eraser">Clean up</button>
+    <button id="links" data-icon="link-horizontal" aria-pressed="false">Include links</button>
+  </div>
+  <div id="summary"></div>
+  <div class="panel">
+    <div id="sheet" tabindex="0" role="region" aria-label="Table preview"></div>
+    <div class="foot">
+      <div id="size" aria-live="polite"></div>
+      <div class="pager">
+        <button id="prev" class="square" data-icon="chevron-left" aria-label="Previous page"></button>
+        <span id="range"></span>
+        <button id="next" class="square" data-icon="chevron-right" aria-label="Next page"></button>
+      </div>
+    </div>
+  </div>
+</main>
 </div>
-<div class="panel"><div id="sheet"></div></div>
-<div class="actions">
-<button id="copy" class="primary">Copy for spreadsheets</button>
-<button id="excel">Excel .xlsx</button>
-<button id="csv">CSV</button>
-<button id="md">Markdown</button>
-</div>
-<p class="note">Preview shows the first 100 rows. Export includes every captured row. Use Excel export to preserve IDs and leading zeros as text.</p>
-</main></body></html>
+<section id="empty" hidden><i data-icon="table-2"></i><h1>Pick a table to start</h1><p id="reason"></p><button id="instructions">How to capture a table</button></section>
+<dialog aria-labelledby="dialogTitle" id="dialog">
+  <div class="heading"><h2 id="dialogTitle"></h2><button id="close" class="plain square" aria-label="Close" data-icon="x"></button></div>
+  <div id="body"></div>
+</dialog>
+<div id="status" role="status"></div>
+</body></html>
