@@ -2,13 +2,13 @@
 
 Pick a table in Chrome, select the rows and columns you want and download a clean spreadsheet. Grid to Sheet can collect multiple pages, keep order IDs as text and put several tables in one Excel workbook.
 
-[Interactive demo](https://shresth-soni.github.io/grid-to-sheet/extension/) · [Download v1.1.0](https://github.com/shresth-soni/grid-to-sheet/releases/tag/v1.1.0) · [Privacy](PRIVACY.md) · [Store materials](store.md)
+[Interactive demo](https://shresth-soni.github.io/grid-to-sheet/extension/) · [Download v1.1.1](https://github.com/shresth-soni/grid-to-sheet/releases/tag/v1.1.1) · [Privacy](PRIVACY.md) · [Store materials](store.md)
 
 ![Editor with a table picker, column controls and selected order rows](assets/review.png)
 
 ## Install
 
-Download **grid-to-sheet-1.1.0.zip** from [Releases](https://github.com/shresth-soni/grid-to-sheet/releases/latest). Extract the ZIP to a folder you can leave in place. Open `chrome://extensions` in desktop Chrome 134 or newer, enable Developer mode, choose **Load unpacked** and select the folder that contains `manifest.json`. From a checkout use the `extension` directory. Unpacked versions need manual updates.
+Download **grid-to-sheet-1.1.1.zip** from [Releases](https://github.com/shresth-soni/grid-to-sheet/releases/latest). Extract the ZIP to a folder you can leave in place. Open `chrome://extensions` in desktop Chrome 134 or newer, enable Developer mode, choose **Load unpacked** and select the folder that contains `manifest.json`. From a checkout use the `extension` directory. Unpacked versions need manual updates.
 
 ## Capture and export
 
@@ -27,6 +27,10 @@ Use **/** to search, **Ctrl/Cmd + C** to copy the table when no text is selected
 - Infinite scrolling, virtual rows that have not loaded, frames, canvas grids, PDFs and restricted Chrome pages are unsupported. A capture is bounded by 200,000 cells, 1,024 source columns, size limits on text and storage, and up to 4 MB per additional public page. Use smaller captures when prompted.
 - Excel writes text cells to protect leading zeros, large identifiers and formula-like strings. Choose numeric conversion in the spreadsheet if needed. Clipboard and CSV prefix potentially active formula strings with an apostrophe. Clipboard converts embedded tabs and newlines to spaces. JSON uses the exported headings as keys and adds numeric suffixes to duplicates.
 - Chrome passes the capture through temporary session storage. Reloading or closing the editor discards the preview. Theme preference is saved locally. No analytics, remote code, developer server, account or AI credits are required.
+
+## Support
+
+[Buy me a coffee](https://buymeacoffee.com/shresth.soni) to support development. All features are free. For bugs and feature requests, [open an issue](https://github.com/shresth-soni/grid-to-sheet/issues).
 
 ## Development
 

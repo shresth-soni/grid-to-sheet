@@ -58,7 +58,12 @@ aside h2{font-size:14px;font-weight:650;margin:0 9px 12px;gap:9px}
 .column small{font-size:12px;color:var(--muted);min-width:12px}
 .column .square{min-height:32px;min-width:32px;color:var(--muted)}
 .column svg{width:14px;height:14px}
-.local{gap:8px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding:19px 22px}
+aside footer{border-top:1px solid var(--line);padding:15px 16px}
+.support{width:100%;font-size:13px;justify-content:flex-start;background:var(--faint);box-shadow:none}
+.support svg:first-child{color:var(--green)}
+.support svg:last-child{margin-left:auto;color:var(--muted);width:15px;height:15px}
+.support:is(:hover,:focus-visible){background:var(--tint);color:var(--green)}
+.local{justify-content:center;gap:8px;color:var(--muted);font-size:12px;margin-top:12px}
 .local svg{width:14px;height:14px}
 main{display:flex;flex-direction:column;min-height:0;min-width:0;padding:26px clamp(16px,2.4vw,44px) 28px}
 .heading{gap:10px;min-width:0}

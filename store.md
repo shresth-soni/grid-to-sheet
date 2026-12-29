@@ -29,7 +29,7 @@ Free · English · Suggested category Workflow & Planning
 
 - [Product page](https://shresth-soni.github.io/grid-to-sheet/) · [Live demo](https://shresth-soni.github.io/grid-to-sheet/extension/)
 - [Privacy policy and Limited Use](https://github.com/shresth-soni/grid-to-sheet/blob/main/PRIVACY.md) · [Support](https://github.com/shresth-soni/grid-to-sheet/issues)
-- [Upload ZIP](https://github.com/shresth-soni/grid-to-sheet/releases/download/v1.1.0/grid-to-sheet-1.1.0.zip) · [128 px icon](extension/icons/128.png)
+- [Upload ZIP](https://github.com/shresth-soni/grid-to-sheet/releases/download/v1.1.1/grid-to-sheet-1.1.1.zip) · [128 px icon](extension/icons/128.png)
 - Screenshots in order · [Selecting data](assets/review.png) · [Multi-sheet export](assets/export.png) · [Dark mode and cleanup](assets/dark.png)
 - [Small promo tile](assets/promo-440.png) · [Marquee](assets/promo-1400.png)
 
@@ -46,6 +46,8 @@ Free · English · Suggested category Workflow & Planning
 **Remote code** — None. The scripts, icons and Excel compression library ship in the ZIP. Additional public HTML pages are read as data. No remote scripts are executed by the extension.
 
 **Data handling** — The extension handles website content, including selected page hostname, table headings, text and link URLs. It does not track browsing history. Processing stays on device. Optional page collection can contact the same origin or advance a site's existing pager in its own session. No developer server receives the content. Exports and clipboard writes are user initiated. The editor discards data when closed or reloaded. See the privacy policy for retention details.
+
+**Optional support** — The sidebar has a voluntary Buy Me a Coffee link. It opens in a separate tab on click without sending the source URL or captured data. All features are free.
 
 Complete the dashboard's current disclosures and certifications based on these behaviors. Check publisher identity, contact details, distribution settings and the preview before submitting.
 

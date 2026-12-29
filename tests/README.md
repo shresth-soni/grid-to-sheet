@@ -1,4 +1,4 @@
-# Grid to Sheet 1.1.0 checks
+# Grid to Sheet 1.1.1 checks
 
 Run from the repository root. Unit tests use Node 22 or newer. Browser checks use Python 3.11+, Playwright and openpyxl with Chrome for Testing 149 or newer. Set TEST_CHROME to the executable path if it is outside the default Playwright installation.
 
@@ -7,8 +7,8 @@ node --test
 python -m pip install playwright openpyxl
 python -m playwright install chromium
 python tests/package.py ..
-python tests/browser.py --zip ../grid-to-sheet-1.1.0.zip
-python tests/browser.py --zip ../grid-to-sheet-1.1.0.zip --live
+python tests/browser.py --zip ../grid-to-sheet-1.1.1.zip
+python tests/browser.py --zip ../grid-to-sheet-1.1.1.zip --live
 ```
 
 The browser suite uses an isolated profile and Chrome DevTools Protocol Extensions.triggerAction to exercise the actual packaged toolbar action. It tests local HTML, ARIA and DIV grids, hidden cells and rows, grouped headers, column and row controls, filters, sorting, duplicate removal, link extraction, the clipboard action, and downloaded workbooks and text formats. Pass --screenshots to regenerate the three listing screenshots from fictional data.

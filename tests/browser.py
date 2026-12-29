@@ -113,6 +113,19 @@ def local():
     threading.Thread(target=server.serve_forever,daemon=True).start()
     uri='http://127.0.0.1:'+str(server.server_port)
     page=capture(uri,'table td:visible')
+    target='https://buymeacoffee.com/shresth.soni'
+    support=page.locator('a.support')
+    expect(support).to_have_attribute('href',target)
+    expect(support).to_be_in_viewport()
+    # Verify the outgoing request without contacting the payment site.
+    browser.route(target,lambda r:r.fulfill(content_type='text/html',body='Support'))
+    with browser.expect_page() as opened:
+        support.click()
+    tab=opened.value
+    expect(tab).to_have_url(target)
+    assert tab.evaluate("window.opener===null && !document.referrer")
+    tab.close()
+    browser.unroute(target)
     expect(page.locator('#tableCount')).to_have_text('4')
     expect(page.locator('#size')).to_have_text('4 rows selected · 4 columns')
     page.click('#links')
@@ -157,6 +170,8 @@ def local():
     assert 'ID' not in json.loads(export(page,'json'))[0]
     page.click('#theme')
     page.set_viewport_size({'width':375,'height':760})
+    page.click('#sidebarToggle')
+    expect(support).to_be_in_viewport()
     assert page.evaluate('document.body.scrollWidth<=window.innerWidth')
     page.close()
     server.shutdown()

@@ -1,6 +1,6 @@
 # Grid to Sheet privacy policy
 
-Effective December 29, 2026 · Version 1.1.0
+Effective December 29, 2026 · Version 1.1.1
 
 Grid to Sheet helps you select web tables and export them to spreadsheets and other file formats. It works on the active page when you invoke the toolbar action or its shortcut. It does not monitor browsing in the background.
 
@@ -13,6 +13,10 @@ The light or dark theme preference is stored in local storage until cleared or u
 ## Optional page collection
 
 If you choose Collect pages, the extension can request additional public HTML pages from the current origin with credentials and referrer omitted. Alternatively, it can activate the site's own Next control. In that case the site may use its usual signed-in session, update the source page and make its own network requests. The source site can observe requests as it normally would. No extracted table data is sent to the developer or to a spreadsheet service.
+
+## Optional support
+
+The “Buy me a coffee” link opens [Buy Me a Coffee](https://buymeacoffee.com/shresth.soni) in a separate tab only when you click it. No table content, page address or referral identifier is attached. That website handles its own visits and payments. All extension features are free.
 
 ## Limited Use
 

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Grid to Sheet – Copy web tables to Excel",
   "description": "Pick a web table, filter rows, remove duplicates and export to Excel, CSV, JSON or Markdown. Copy directly into spreadsheets.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "minimum_chrome_version": "134",
   "permissions": ["activeTab","scripting","storage"],
   "action": {"default_title": "Grid to Sheet · Pick a table"},
