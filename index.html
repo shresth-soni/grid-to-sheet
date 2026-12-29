@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grid to Sheet · Copy web tables to Excel for Chrome</title>
+<meta name="description" content="Choose columns from web tables, copy to a spreadsheet or export Excel, CSV and Markdown files locally.">
+<meta property="og:image" content="https://shresth-soni.github.io/grid-to-sheet/assets/review.png">
+<link rel="icon" href="extension/icons/32.png"><link rel="stylesheet" href="extension/style.css">
+<style>
+:root{background:white}
+header{border:none}
+header a{margin-left:auto}
+section{background:#d8f6e9;padding:60px clamp(18px,5vw,62px) 0;border-radius:26px;overflow:hidden;text-align:center}
+h1{font-size:clamp(36px,5.4vw,68px);letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+section p{font-size:clamp(17px,2vw,21px);color:#404454;max-width:57ch;margin:20px auto}
+.actions{justify-content:center;margin:28px auto 44px}
+.btn{padding:14px 22px;font-size:16px}
+section img{width:100%;display:block;border-radius:12px 12px 0 0;box-shadow:0 7px 28px #1b24421a}
+article{max-width:72ch;margin:52px auto 20px}
+article li{margin:18px 0;font-size:18px;padding-left:10px}
+footer{border-top:1px solid var(--line);padding:22px 0;display:flex;flex-wrap:wrap;gap:18px}
+@media(max-width:600px){main{padding-top:10px}section{padding-top:38px}.actions{margin-bottom:24px}}
+</style></head>
+<body>
+<header><div class="wrap"><img width="38" height="38" src="extension/icons/48.png" alt=""><strong>Grid to Sheet</strong><a href="https://github.com/shresth-soni/grid-to-sheet">GitHub ↗</a></div></header>
+<main class="wrap">
+<section><h1>Take a table into Excel.</h1><p>Pick the columns you need from an HTML table. Download a workbook that keeps long order numbers and leading zeros as text.</p>
+<div class="actions"><a class="btn primary" href="extension/">Try the demo</a><a class="btn" href="https://github.com/shresth-soni/grid-to-sheet/releases/latest">Download for Chrome</a></div>
+<a href="extension/"><img src="assets/review.png" alt="Try Grid to Sheet with sample data"></a></section>
+<article><h2>How it works</h2><ol><li>Click Grid to Sheet on a page with a visible HTML table. Choose the table from the list.</li><li>Preview the first 100 rows and uncheck unwanted columns. Merged cells keep their value in the upper-left corner.</li><li>Copy the selected columns or save Excel, CSV or Markdown. Exports include the full captured table.</li></ol>
+<p>Only HTML tables in the main page are supported. The extension cannot fetch unrendered rows, additional pages, canvas tables or embedded documents. Large pages may hit the 200,000-cell, 1,024-column, two-million-character or Chrome session storage limits. Excel output stores text rather than calculating formulas. CSV and clipboard output prefix potentially active formulas with an apostrophe. Clipboard output flattens line breaks. Use XLSX to preserve exact IDs and numeric-looking text.</p>
+<p><a href="https://github.com/shresth-soni/grid-to-sheet#install">Installation instructions</a></p></article>
+</main><footer class="wrap">Free and open source <a href="https://github.com/shresth-soni/grid-to-sheet/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/shresth-soni/grid-to-sheet/issues">Feedback</a></footer>
+</body></html>

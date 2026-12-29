@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grid to Sheet · Copy web tables to Excel</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="style.css">
+
+<script type="module" src="app.mjs"></script>
+</head><body>
+<header><div class="wrap">
+<img width="36" height="36" src="icons/48.png" alt=""><strong>Grid to Sheet</strong>
+<span id="mode"></span><a hidden id="get" href="https://github.com/shresth-soni/grid-to-sheet/releases/latest">Get the extension ↗</a>
+</div></header>
+<main class="wrap">
+<h1>Choose your columns</h1><p>Preview the table and select the columns you want to take with you.</p>
+<div role="status" id="status"></div>
+<div class="actions">
+<select id="source" aria-label="Choose table"></select>
+<span id="size" class="pill"></span>
+<button id="toggle">Clear columns</button>
+</div>
+<div class="panel"><div id="sheet"></div></div>
+<div class="actions">
+<button id="copy" class="primary">Copy for spreadsheets</button>
+<button id="excel">Excel .xlsx</button>
+<button id="csv">CSV</button>
+<button id="md">Markdown</button>
+</div>
+<p class="note">Preview shows the first 100 rows. Export includes every captured row. Use Excel export to preserve IDs and leading zeros as text.</p>
+</main></body></html>
