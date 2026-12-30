@@ -1,5 +1,7 @@
 # Grid to Sheet
 
+[![Install from the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_in_Chrome-116B54?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/obilklhfjjdcilopjpecghklfhnkaeac?utm_source=github&utm_medium=readme&utm_campaign=grid_launch)
+
 Pick a table in Chrome, select the rows and columns you want and download a clean spreadsheet. Grid to Sheet can collect multiple pages, keep order IDs as text and put several tables in one Excel workbook.
 
 [Interactive demo](https://shresth-soni.github.io/grid-to-sheet/extension/) · [Download v1.1.1](https://github.com/shresth-soni/grid-to-sheet/releases/tag/v1.1.1) · [Privacy](PRIVACY.md) · [Store materials](store.md)
@@ -7,6 +9,10 @@ Pick a table in Chrome, select the rows and columns you want and download a clea
 ![Editor with a table picker, column controls and selected order rows](assets/review.png)
 
 ## Install
+
+[Open the Chrome Web Store listing](https://chromewebstore.google.com/detail/obilklhfjjdcilopjpecghklfhnkaeac?utm_source=github&utm_medium=readme&utm_campaign=grid_launch) in desktop Chrome and select **Add to Chrome**.
+
+### Manual installation
 
 Download **grid-to-sheet-1.1.1.zip** from [Releases](https://github.com/shresth-soni/grid-to-sheet/releases/latest). Extract the ZIP to a folder you can leave in place. Open `chrome://extensions` in desktop Chrome 134 or newer, enable Developer mode, choose **Load unpacked** and select the folder that contains `manifest.json`. From a checkout use the `extension` directory. Unpacked versions need manual updates.
 
