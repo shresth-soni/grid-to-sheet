@@ -8,6 +8,8 @@ Pick a table in Chrome, select the rows and columns you want and download a clea
 
 ![Editor with a table picker, column controls and selected order rows](assets/review.png)
 
+[Try the two-minute Excel exercise](keep-leading-zeros.md) · Clean 29 sample rows and check that `0081734` survives export.
+
 ## Install
 
 [Open the Chrome Web Store listing](https://chromewebstore.google.com/detail/obilklhfjjdcilopjpecghklfhnkaeac?utm_source=github&utm_medium=readme&utm_campaign=grid_launch) in desktop Chrome and select **Add to Chrome**.
