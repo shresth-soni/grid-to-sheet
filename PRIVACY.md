@@ -1,14 +1,14 @@
 # Grid to Sheet privacy policy
 
-Effective December 29, 2026 · Version 1.1.1
+Versions 1.1.1 and 1.2.0
 
 Grid to Sheet helps you select web tables and export them to spreadsheets and other file formats. It works on the active page when you invoke the toolbar action or its shortcut. It does not monitor browsing in the background.
 
 ## Data handled on your device
 
-The extension reads the page hostname, table names, displayed cell text, structure and HTTP or HTTPS link destinations. The editor may include other visible tables on the same page. Link destinations can contain private query parameters, so review URLs before sharing exports. Table data stays in Chrome's in-memory session storage until the editor reads it. If the editor does not open, the handoff can remain until the browser session ends. The open editor works in memory. Reloading or closing it discards the preview.
+The extension reads the page hostname, table names, displayed cell text, structure and HTTP or HTTPS link destinations. The editor may include other visible tables on the same page. Link destinations can contain private query parameters, so review URLs before sharing exports. In version 1.2.0, quick export formats the selected table in the extension worker without saving it for recovery. The full editor receives table data through Chrome’s in-memory session storage. If the editor does not open, the handoff can remain until the browser session ends. In version 1.1.1, closing or reloading the editor discards the preview. In version 1.2.0, Chrome keeps the latest edited preview, including the original tables and edits, in in-memory session storage for recovery. Reopen a closed tab or reload to recover it. The next edited preview replaces it. Tools → Forget preview clears recovery for that tab. Recovery ends when Chrome ends the session and may be unavailable for very large captures.
 
-The light or dark theme preference is stored in local storage until cleared or uninstalled. Copies and downloads are created only on request. Clipboard contents and downloaded files remain under your control. The extension does not read the clipboard or upload files.
+If you choose Save preset in version 1.2.0, the hostname, original headers, column visibility, link setting and cleanup preferences are retained locally until you delete the preset, clear storage or uninstall. Headings may contain sensitive text. The light or dark theme preference is stored in local storage until cleared or uninstalled. Copies and downloads are created only on request. Clipboard contents and downloaded files remain under your control. The extension does not read the clipboard or upload files.
 
 ## Optional page collection
 
